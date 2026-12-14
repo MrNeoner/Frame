@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+FRAME_Setup.exe
+config.json
+.frame_wtest
